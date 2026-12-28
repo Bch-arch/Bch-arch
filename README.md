@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.gif" alt="NUN0" width="100%" />
+  <img src="assets/banner_final.png" alt="NUN0" width="100%" />
 
   <br /><br />
 
