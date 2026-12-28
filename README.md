@@ -51,7 +51,7 @@
 
 ### `CONTRIBUTIONS`
 
-<img alt="snake" src="https://raw.githubusercontent.com/TU_USUARIO/TU_USUARIO/output/github-contribution-grid-snake.svg" />
+<img alt="snake" src="https://raw.githubusercontent.com/Bch-arch/Bch-arch/output/github-contribution-grid-snake.svg" />
 
 <br /><br />
 
