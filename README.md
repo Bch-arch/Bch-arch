@@ -1,28 +1,28 @@
 <div align="center">
-  <img src="assets/banner_final.png" alt="NUN0" width="100%" />
+  <img src="assets/header_manga.svg" alt="NUN0 Manga Header" width="100%" />
 
   <br /><br />
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=0D1117&center=true&vCenter=true&width=600&lines=Building+with+AI+%26+Automation;Minimalist+Monochrome+Dev;One+commit+at+a+time..." alt="NUN0 Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=NUN0+%E2%80%A2+AI+%26+Automation;C%2B%2B+%E2%80%A2+Rust+%E2%80%A2+TypeScript+%E2%80%A2+PostgreSQL;C%C3%B3digo+limpio+y+eficiente+%E2%9C%A6" alt="NUN0 Typing" />
 
   <br />
 
-  <img src="https://img.shields.io/badge/STATUS-BUILDING-0D1117?style=for-the-badge&labelColor=0D1117" alt="Status" />
-  <img src="https://img.shields.io/badge/MODE-FOCUS-0D1117?style=for-the-badge&labelColor=0D1117" alt="Mode" />
-  <img src="https://img.shields.io/badge/STYLE-MONOCHROME-0D1117?style=for-the-badge&labelColor=0D1117" alt="Style" />
+  <img src="https://img.shields.io/badge/STATUS-BUILDING-2563EB?style=flat-square&labelColor=161B22" alt="Status" />
+  <img src="https://img.shields.io/badge/MODE-FOCUS-E11D48?style=flat-square&labelColor=161B22" alt="Mode" />
+  <img src="https://img.shields.io/badge/CORE-C%2B%2B_%E2%80%A2_RUST_%E2%80%A2_TS-1E3A8A?style=flat-square&labelColor=161B22" alt="Core" />
 </div>
 
 ---
 
 ## Know About Me
 
-<img align="right" src="assets/standing.png" width="180" alt="NUN0" />
+<img align="right" src="https://i.imgur.com/960GLyz.gif" width="250" alt="Konata Chill Keyboard" />
 
 **Hey there! I'm NUN0**
 
-- Construyendo herramientas con IA, automatización y desarrollo web.
-- Estética minimalista en blanco y negro, código limpio y directo.
-- Aprendiendo y mejorando un commit a la vez.
+- Construyo con herramientas de IA, automatización y desarrollo web.
+- Código limpio y eficiente.
+- Obsesionado con el rendimiento, sistemas rápidos y cero código basura.
 
 <br clear="right" />
 
@@ -30,12 +30,9 @@
 
 <div align="center">
 
-### `VIBE`
+### `VIBE` <img src="https://media.tenor.com/az5VPJJfMiwAAAAj/luckystar-dance.gif" height="42" alt="Konata Dance" />
 
-![AI](https://img.shields.io/badge/AI_%26_AUTOMATION-0D1117?style=for-the-badge)
-![Minimal](https://img.shields.io/badge/MINIMALISM-0D1117?style=for-the-badge)
-![Code](https://img.shields.io/badge/CLEAN_CODE-0D1117?style=for-the-badge)
-![Night](https://img.shields.io/badge/NIGHT_CODER-0D1117?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI_%26_AUTOMATION-2563EB?style=flat-square) ![Systems](https://img.shields.io/badge/LOW--LEVEL_SYSTEMS-161B22?style=flat-square) ![Code](https://img.shields.io/badge/CLEAN_CODE-E11D48?style=flat-square) ![Night](https://img.shields.io/badge/NIGHT_CODER-161B22?style=flat-square)
 
 </div>
 
@@ -49,20 +46,16 @@
 
 <div align="center">
 
-### `CONTRIBUTIONS`
+### `TECHSTACK`
 
-<img alt="snake" src="https://raw.githubusercontent.com/Bch-arch/Bch-arch/output/github-contribution-grid-snake.svg" />
+<img src="https://skillicons.dev/icons?i=cpp,rust,ts,py,go&theme=dark" alt="Languages & Core" />
+<br /><br />
+<img src="https://skillicons.dev/icons?i=postgres,redis,nodejs,docker&theme=dark" alt="Backend & Data" />
+<br /><br />
+<img src="https://skillicons.dev/icons?i=linux,git,github,neovim&theme=dark" alt="Systems & Tools" />
 
 <br /><br />
 
-### `TECHSTACK`
-
-| Frontend | Backend & Database | DevOps & Tools |
-| :--- | :--- | :--- |
-| ![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwind-css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=white) | ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=white) | ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=white) |
-
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=90&section=footer" width="100%" />
+  <img src="assets/footer_manga.svg" alt="NUN0 Manga Footer" width="100%" />
 
 </div>
