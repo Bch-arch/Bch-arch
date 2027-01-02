@@ -30,7 +30,7 @@
 
 <div align="center">
 
-### `VIBE` <img src="https://media1.tenor.com/m/xGbzcBL9rVYAAAAC/lucky-star-intro-lucky-star.gif" height="48" alt="Konata Dance" />
+### `VIBE` <img src="assets/vibe_konata.svg" height="54" alt="Konata Dance" />
 
 ![AI](https://img.shields.io/badge/AI_%26_AUTOMATION-2563EB?style=flat-square) ![Systems](https://img.shields.io/badge/LOW--LEVEL_SYSTEMS-161B22?style=flat-square) ![Code](https://img.shields.io/badge/CLEAN_CODE-E11D48?style=flat-square) ![Night](https://img.shields.io/badge/NIGHT_CODER-161B22?style=flat-square)
 
