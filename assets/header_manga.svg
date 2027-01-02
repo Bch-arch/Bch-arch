@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190">
+<defs>
+<pattern id="halftone" width="10" height="10" patternUnits="userSpaceOnUse">
+<circle cx="3" cy="3" r="1.2" fill="#ffffff" fill-opacity="0.14"/>
+</pattern>
+<pattern id="speedlines" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-22)">
+<line x1="0" y1="0" x2="0" y2="24" stroke="#ffffff" stroke-width="2" stroke-opacity="0.08"/>
+</pattern>
+<clipPath id="panel3Clip">
+<rect x="706" y="8" width="186" height="174"/>
+</clipPath>
+</defs>
+<!-- Outer Crisp White Manga Gutter Frame -->
+<rect x="0" y="0" width="900" height="190" fill="#ffffff"/>
+<!-- PANEL 1: Vertical Japanese Katakana -->
+<rect x="8" y="8" width="104" height="174" fill="#09090b"/>
+<rect x="8" y="8" width="104" height="174" fill="url(#halftone)"/>
+<text x="60" y="72" text-anchor="middle" fill="#60a5fa" font-family="sans-serif" font-weight="900" font-size="34">ヌ</text>
+<text x="60" y="116" text-anchor="middle" fill="#60a5fa" font-family="sans-serif" font-weight="900" font-size="34">ノ</text>
+<text x="60" y="158" text-anchor="middle" fill="#8b949e" font-family="monospace" font-weight="700" font-size="13" letter-spacing="2">#01</text>
+<!-- PANEL 2: Hero NUN0 with Animated Speed Lines -->
+<rect x="120" y="8" width="578" height="174" fill="#09090b"/>
+<rect x="120" y="8" width="578" height="174" fill="url(#speedlines)">
+<animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite"/>
+</rect>
+<!-- Corner red/blue manga accents -->
+<rect x="120" y="8" width="76" height="5" fill="#e11d48"/>
+<rect x="622" y="177" width="76" height="5" fill="#2563eb"/>
+<text x="409" y="56" text-anchor="middle" fill="#e11d48" font-family="monospace" font-weight="800" font-size="13" letter-spacing="6">DEVELOPER</text>
+<text x="409" y="122" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="66" letter-spacing="12">NUN0</text>
+<rect x="355" y="142" width="108" height="5" fill="#2563eb">
+<animate attributeName="width" values="84;128;84" dur="2.4s" repeatCount="indefinite"/>
+<animate attributeName="x" values="367;345;367" dur="2.4s" repeatCount="indefinite"/>
+</rect>
+<!-- PANEL 3: Animated Konata Winking Thumbs-Up + Speech Bubble -->
+<rect x="706" y="8" width="186" height="174" fill="#09090b"/>
+<g clip-path="url(#panel3Clip)">
+<g>
+<animateTransform attributeName="transform" type="translate" values="0,4; 0,-4; 0,4" dur="1.8s" repeatCount="indefinite"/>
+<image href="data:image/jpeg;base64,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" x="700" y="4" width="198" height="198" preserveAspectRatio="xMidYMid slice"/>
+</g>
+<!-- Animated Manga Speech Bubble -->
+<g>
+<animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="1.6s" repeatCount="indefinite"/>
+<rect x="716" y="16" width="72" height="24" rx="12" fill="#ffffff" stroke="#09090b" stroke-width="2.5"/>
+<text x="752" y="32" text-anchor="middle" fill="#09090b" font-family="monospace" font-weight="900" font-size="11">«code!»</text>
+</g>
+</g>
+</svg>
